@@ -1,57 +1,18 @@
 {
-  "last_updated": "2026-12-03 17:16:45",
+  "last_updated": "2026-12-05 00:11:13",
   "stocks": [
     {
-      "code": "6225",
-      "name": "天瀚",
-      "close": 98.6,
-      "change_pct": 9.92,
-      "ma20": 81.88,
-      "volume": 372,
-      "volume_ma5": 87,
-      "volume_ratio": 4.29,
-      "foreign_net": 10,
+      "code": "8466",
+      "name": "美吉吉-KY",
+      "close": 19.35,
+      "change_pct": 9.94,
+      "ma20": 13.63,
+      "volume": 84,
+      "volume_ma5": 36,
+      "volume_ratio": 2.31,
+      "foreign_net": 9,
       "trust_net": 0,
-      "lot_cost": 98600
-    },
-    {
-      "code": "6412",
-      "name": "群電",
-      "close": 55.6,
-      "change_pct": 9.88,
-      "ma20": 52.3,
-      "volume": 2588,
-      "volume_ma5": 685,
-      "volume_ratio": 3.78,
-      "foreign_net": 416,
-      "trust_net": -124,
-      "lot_cost": 55600
-    },
-    {
-      "code": "6906",
-      "name": "現觀科",
-      "close": 69.0,
-      "change_pct": 9.87,
-      "ma20": 65.06,
-      "volume": 79,
-      "volume_ma5": 30,
-      "volume_ratio": 2.68,
-      "foreign_net": 6,
-      "trust_net": 0,
-      "lot_cost": 69000
-    },
-    {
-      "code": "2397",
-      "name": "友通",
-      "close": 58.2,
-      "change_pct": 7.58,
-      "ma20": 54.71,
-      "volume": 409,
-      "volume_ma5": 73,
-      "volume_ratio": 5.59,
-      "foreign_net": 17,
-      "trust_net": 0,
-      "lot_cost": 58200
+      "lot_cost": 19350
     }
   ]
 }
