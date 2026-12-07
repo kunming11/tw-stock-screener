@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-05 00:11:13",
+  "last_updated": "2026-12-08 04:56:44",
   "stocks": [
     {
       "code": "8466",
       "name": "美吉吉-KY",
       "close": 19.35,
       "change_pct": 9.94,
-      "ma20": 13.63,
-      "volume": 84,
-      "volume_ma5": 36,
-      "volume_ratio": 2.31,
-      "foreign_net": 9,
+      "ma20": 13.95,
+      "volume": 133,
+      "volume_ma5": 50,
+      "volume_ratio": 2.66,
+      "foreign_net": 25,
       "trust_net": 0,
       "lot_cost": 19350
     }
