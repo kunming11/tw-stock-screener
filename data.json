@@ -1,96 +1,18 @@
 {
-  "last_updated": "2026-12-11 08:28:49",
+  "last_updated": "2026-12-12 08:41:42",
   "stocks": [
     {
-      "code": "2374",
-      "name": "佳能",
-      "close": 56.3,
-      "change_pct": 9.96,
-      "ma20": 46.67,
-      "volume": 29156,
-      "volume_ma5": 3365,
-      "volume_ratio": 8.66,
-      "foreign_net": -743,
-      "trust_net": 2,
-      "lot_cost": 56300
-    },
-    {
-      "code": "8374",
-      "name": "羅昇",
-      "close": 67.4,
-      "change_pct": 9.95,
-      "ma20": 57.64,
-      "volume": 1622,
-      "volume_ma5": 595,
-      "volume_ratio": 2.72,
-      "foreign_net": 133,
-      "trust_net": 0,
-      "lot_cost": 67400
-    },
-    {
-      "code": "1409",
-      "name": "新纖",
-      "close": 22.35,
-      "change_pct": 7.97,
-      "ma20": 21.03,
-      "volume": 12155,
-      "volume_ma5": 3731,
-      "volume_ratio": 3.26,
-      "foreign_net": 3352,
-      "trust_net": 0,
-      "lot_cost": 22350
-    },
-    {
-      "code": "6431",
-      "name": "光麗-KY",
-      "close": 16.5,
-      "change_pct": 7.84,
-      "ma20": 15.48,
-      "volume": 95,
-      "volume_ma5": 13,
-      "volume_ratio": 7.09,
-      "foreign_net": 8,
-      "trust_net": 0,
-      "lot_cost": 16500
-    },
-    {
-      "code": "7821",
-      "name": "神數",
-      "close": 33.0,
-      "change_pct": 7.84,
-      "ma20": 30.61,
-      "volume": 347,
-      "volume_ma5": 70,
-      "volume_ratio": 4.97,
-      "foreign_net": 11,
-      "trust_net": 0,
-      "lot_cost": 33000
-    },
-    {
-      "code": "2543",
-      "name": "皇昌",
-      "close": 27.3,
-      "change_pct": 7.48,
-      "ma20": 25.21,
-      "volume": 1627,
-      "volume_ma5": 673,
-      "volume_ratio": 2.42,
-      "foreign_net": 73,
-      "trust_net": 0,
-      "lot_cost": 27300
-    },
-    {
-      "code": "1603",
-      "name": "華電",
-      "close": 30.5,
-      "change_pct": 7.21,
-      "ma20": 28.6,
-      "volume": 1057,
-      "volume_ma5": 69,
-      "volume_ratio": 15.4,
-      "foreign_net": 13,
-      "trust_net": 0,
-      "lot_cost": 30500
+      "code": "6743",
+      "name": "安普新",
+      "close": 35.3,
+      "change_pct": 9.46,
+      "ma20": 32.24,
+      "volume": 3872,
+      "volume_ma5": 398,
+      "volume_ratio": 9.74,
+      "foreign_net": 823,
+      "trust_net": -2,
+      "lot_cost": 35300
     }
   ]
 }
