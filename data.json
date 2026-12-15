@@ -1,18 +1,57 @@
 {
-  "last_updated": "2026-12-12 08:41:42",
+  "last_updated": "2026-12-15 11:56:10",
   "stocks": [
     {
-      "code": "6743",
-      "name": "安普新",
-      "close": 35.3,
-      "change_pct": 9.46,
-      "ma20": 32.24,
-      "volume": 3872,
-      "volume_ma5": 398,
-      "volume_ratio": 9.74,
-      "foreign_net": 823,
-      "trust_net": -2,
-      "lot_cost": 35300
+      "code": "7823",
+      "name": "奧義賽博-KY創",
+      "close": 90.4,
+      "change_pct": 9.98,
+      "ma20": 72.36,
+      "volume": 1458,
+      "volume_ma5": 583,
+      "volume_ratio": 2.5,
+      "foreign_net": 63,
+      "trust_net": 0,
+      "lot_cost": 90400
+    },
+    {
+      "code": "5203",
+      "name": "訊連",
+      "close": 62.9,
+      "change_pct": 9.97,
+      "ma20": 55.21,
+      "volume": 5274,
+      "volume_ma5": 1478,
+      "volume_ratio": 3.57,
+      "foreign_net": 102,
+      "trust_net": 0,
+      "lot_cost": 62900
+    },
+    {
+      "code": "2939",
+      "name": "永邑-KY",
+      "close": 24.4,
+      "change_pct": 9.91,
+      "ma20": 22.34,
+      "volume": 141,
+      "volume_ma5": 27,
+      "volume_ratio": 5.24,
+      "foreign_net": 4,
+      "trust_net": 0,
+      "lot_cost": 24400
+    },
+    {
+      "code": "3149",
+      "name": "正達",
+      "close": 58.8,
+      "change_pct": 9.91,
+      "ma20": 58.97,
+      "volume": 13543,
+      "volume_ma5": 3323,
+      "volume_ratio": 4.08,
+      "foreign_net": 652,
+      "trust_net": 0,
+      "lot_cost": 58800
     }
   ]
 }
