@@ -1,18 +1,4 @@
 {
-  "last_updated": "2026-12-16 11:03:13",
-  "stocks": [
-    {
-      "code": "3149",
-      "name": "正達",
-      "close": 64.6,
-      "change_pct": 9.86,
-      "ma20": 59.2,
-      "volume": 20667,
-      "volume_ma5": 5502,
-      "volume_ratio": 3.76,
-      "foreign_net": 1234,
-      "trust_net": -21,
-      "lot_cost": 64600
-    }
-  ]
+  "last_updated": "2026-12-17 02:11:49",
+  "stocks": []
 }
