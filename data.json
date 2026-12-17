@@ -1,4 +1,96 @@
 {
-  "last_updated": "2026-12-17 02:11:49",
-  "stocks": []
+  "last_updated": "2026-12-17 22:31:40",
+  "stocks": [
+    {
+      "code": "6949",
+      "name": "沛爾*-創",
+      "close": 46.2,
+      "change_pct": 10.0,
+      "ma20": 38.8,
+      "volume": 10065,
+      "volume_ma5": 2881,
+      "volume_ratio": 3.49,
+      "foreign_net": 1984,
+      "trust_net": -2,
+      "lot_cost": 46200
+    },
+    {
+      "code": "5258",
+      "name": "虹堡",
+      "close": 51.8,
+      "change_pct": 9.98,
+      "ma20": 41.99,
+      "volume": 2797,
+      "volume_ma5": 1145,
+      "volume_ratio": 2.44,
+      "foreign_net": 1104,
+      "trust_net": 0,
+      "lot_cost": 51800
+    },
+    {
+      "code": "6215",
+      "name": "和椿",
+      "close": 82.2,
+      "change_pct": 9.89,
+      "ma20": 69.81,
+      "volume": 2440,
+      "volume_ma5": 889,
+      "volume_ratio": 2.75,
+      "foreign_net": 318,
+      "trust_net": 0,
+      "lot_cost": 82200
+    },
+    {
+      "code": "6205",
+      "name": "詮欣",
+      "close": 57.5,
+      "change_pct": 9.73,
+      "ma20": 50.85,
+      "volume": 755,
+      "volume_ma5": 310,
+      "volume_ratio": 2.44,
+      "foreign_net": 317,
+      "trust_net": 0,
+      "lot_cost": 57500
+    },
+    {
+      "code": "3048",
+      "name": "益登",
+      "close": 41.0,
+      "change_pct": 8.9,
+      "ma20": 38.71,
+      "volume": 1924,
+      "volume_ma5": 833,
+      "volume_ratio": 2.31,
+      "foreign_net": 269,
+      "trust_net": 0,
+      "lot_cost": 41000
+    },
+    {
+      "code": "6277",
+      "name": "宏正",
+      "close": 79.3,
+      "change_pct": 8.63,
+      "ma20": 67.67,
+      "volume": 2643,
+      "volume_ma5": 1235,
+      "volume_ratio": 2.14,
+      "foreign_net": 688,
+      "trust_net": -1,
+      "lot_cost": 79300
+    },
+    {
+      "code": "2027",
+      "name": "大成鋼",
+      "close": 47.3,
+      "change_pct": 7.01,
+      "ma20": 45.29,
+      "volume": 16500,
+      "volume_ma5": 7163,
+      "volume_ratio": 2.3,
+      "foreign_net": 1581,
+      "trust_net": 4248,
+      "lot_cost": 47300
+    }
+  ]
 }
