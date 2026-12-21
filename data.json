@@ -1,44 +1,31 @@
 {
-  "last_updated": "2026-12-18 22:11:31",
+  "last_updated": "2026-12-22 01:01:43",
   "stocks": [
-    {
-      "code": "4566",
-      "name": "時碩工業",
-      "close": 75.9,
-      "change_pct": 10.0,
-      "ma20": 64.36,
-      "volume": 4842,
-      "volume_ma5": 1335,
-      "volume_ratio": 3.63,
-      "foreign_net": 543,
-      "trust_net": 0,
-      "lot_cost": 75900
-    },
-    {
-      "code": "9906",
-      "name": "欣巴巴",
-      "close": 29.7,
-      "change_pct": 10.0,
-      "ma20": 29.33,
-      "volume": 789,
-      "volume_ma5": 120,
-      "volume_ratio": 6.59,
-      "foreign_net": 60,
-      "trust_net": 0,
-      "lot_cost": 29700
-    },
     {
       "code": "6794",
       "name": "向榮生技",
       "close": 79.3,
       "change_pct": 9.99,
       "ma20": 69.8,
-      "volume": 336,
+      "volume": 334,
       "volume_ma5": 67,
-      "volume_ratio": 5.05,
-      "foreign_net": 15,
+      "volume_ratio": 5.02,
+      "foreign_net": 27,
       "trust_net": 0,
       "lot_cost": 79300
+    },
+    {
+      "code": "2524",
+      "name": "京城",
+      "close": 32.0,
+      "change_pct": 9.97,
+      "ma20": 30.99,
+      "volume": 230,
+      "volume_ma5": 54,
+      "volume_ratio": 4.24,
+      "foreign_net": 19,
+      "trust_net": 0,
+      "lot_cost": 32000
     },
     {
       "code": "4540",
@@ -46,12 +33,25 @@
       "close": 63.1,
       "change_pct": 9.93,
       "ma20": 50.93,
-      "volume": 11535,
+      "volume": 11416,
       "volume_ma5": 2274,
-      "volume_ratio": 5.07,
-      "foreign_net": 3333,
+      "volume_ratio": 5.02,
+      "foreign_net": 749,
       "trust_net": 0,
       "lot_cost": 63100
+    },
+    {
+      "code": "8374",
+      "name": "羅昇",
+      "close": 74.3,
+      "change_pct": 9.91,
+      "ma20": 59.76,
+      "volume": 2508,
+      "volume_ma5": 1085,
+      "volume_ratio": 2.31,
+      "foreign_net": 35,
+      "trust_net": 0,
+      "lot_cost": 74300
     },
     {
       "code": "9921",
@@ -59,38 +59,12 @@
       "close": 93.3,
       "change_pct": 9.89,
       "ma20": 78.97,
-      "volume": 4774,
+      "volume": 4708,
       "volume_ma5": 468,
-      "volume_ratio": 10.2,
-      "foreign_net": 162,
+      "volume_ratio": 10.06,
+      "foreign_net": 1198,
       "trust_net": 0,
       "lot_cost": 93300
-    },
-    {
-      "code": "5258",
-      "name": "虹堡",
-      "close": 56.9,
-      "change_pct": 9.85,
-      "ma20": 43.14,
-      "volume": 4341,
-      "volume_ma5": 1549,
-      "volume_ratio": 2.8,
-      "foreign_net": 1333,
-      "trust_net": 0,
-      "lot_cost": 56900
-    },
-    {
-      "code": "4590",
-      "name": "富田-創",
-      "close": 72.9,
-      "change_pct": 8.32,
-      "ma20": 65.56,
-      "volume": 486,
-      "volume_ma5": 212,
-      "volume_ratio": 2.29,
-      "foreign_net": 126,
-      "trust_net": 0,
-      "lot_cost": 72900
     }
   ]
 }
