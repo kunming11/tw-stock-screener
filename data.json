@@ -1,44 +1,18 @@
 {
-  "last_updated": "2026-12-25 22:59:31",
+  "last_updated": "2026-12-29 02:01:02",
   "stocks": [
     {
-      "code": "4590",
-      "name": "富田-創",
-      "close": 78.6,
-      "change_pct": 9.93,
-      "ma20": 68.13,
-      "volume": 727,
-      "volume_ma5": 351,
-      "volume_ratio": 2.07,
-      "foreign_net": 12,
-      "trust_net": 0,
-      "lot_cost": 78600
-    },
-    {
-      "code": "1760",
-      "name": "寶齡富錦",
-      "close": 53.1,
-      "change_pct": 8.81,
-      "ma20": 46.72,
-      "volume": 826,
-      "volume_ma5": 123,
-      "volume_ratio": 6.69,
-      "foreign_net": 22,
-      "trust_net": 0,
-      "lot_cost": 53100
-    },
-    {
-      "code": "8249",
-      "name": "菱光",
-      "close": 32.75,
+      "code": "1732",
+      "name": "毛寶",
+      "close": 24.9,
       "change_pct": 8.26,
-      "ma20": 30.09,
-      "volume": 889,
-      "volume_ma5": 190,
-      "volume_ratio": 4.69,
-      "foreign_net": 117,
+      "ma20": 22.61,
+      "volume": 979,
+      "volume_ma5": 86,
+      "volume_ratio": 11.43,
+      "foreign_net": 17,
       "trust_net": 0,
-      "lot_cost": 32750
+      "lot_cost": 24900
     }
   ]
 }
