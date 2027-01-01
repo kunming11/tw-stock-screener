@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 23:33:47",
+  "last_updated": "2027-01-01 23:58:25",
   "stocks": [
     {
       "code": "1536",
@@ -7,9 +7,9 @@
       "close": 51.3,
       "change_pct": 9.97,
       "ma20": 38.62,
-      "volume": 22207,
+      "volume": 22096,
       "volume_ma5": 7965,
-      "volume_ratio": 2.79,
+      "volume_ratio": 2.77,
       "foreign_net": 2639,
       "trust_net": 0,
       "lot_cost": 51300
@@ -20,9 +20,9 @@
       "close": 34.3,
       "change_pct": 9.94,
       "ma20": 30.77,
-      "volume": 4075,
+      "volume": 4051,
       "volume_ma5": 993,
-      "volume_ratio": 4.1,
+      "volume_ratio": 4.08,
       "foreign_net": 599,
       "trust_net": 0,
       "lot_cost": 34300
@@ -33,9 +33,9 @@
       "close": 34.4,
       "change_pct": 9.9,
       "ma20": 30.92,
-      "volume": 1016,
+      "volume": 1008,
       "volume_ma5": 219,
-      "volume_ratio": 4.64,
+      "volume_ratio": 4.61,
       "foreign_net": 39,
       "trust_net": 0,
       "lot_cost": 34400
@@ -46,9 +46,9 @@
       "close": 31.25,
       "change_pct": 9.84,
       "ma20": 26.43,
-      "volume": 3157,
+      "volume": 3133,
       "volume_ma5": 614,
-      "volume_ratio": 5.14,
+      "volume_ratio": 5.1,
       "foreign_net": 341,
       "trust_net": 0,
       "lot_cost": 31250
@@ -59,9 +59,9 @@
       "close": 53.7,
       "change_pct": 9.82,
       "ma20": 47.92,
-      "volume": 13843,
+      "volume": 13735,
       "volume_ma5": 5333,
-      "volume_ratio": 2.6,
+      "volume_ratio": 2.58,
       "foreign_net": 864,
       "trust_net": 0,
       "lot_cost": 53700
@@ -72,9 +72,9 @@
       "close": 63.0,
       "change_pct": 9.57,
       "ma20": 57.49,
-      "volume": 95,
+      "volume": 94,
       "volume_ma5": 20,
-      "volume_ratio": 4.76,
+      "volume_ratio": 4.7,
       "foreign_net": 1,
       "trust_net": 0,
       "lot_cost": 63000
@@ -85,9 +85,9 @@
       "close": 15.0,
       "change_pct": 8.7,
       "ma20": 13.72,
-      "volume": 854,
+      "volume": 845,
       "volume_ma5": 57,
-      "volume_ratio": 14.92,
+      "volume_ratio": 14.78,
       "foreign_net": 84,
       "trust_net": 0,
       "lot_cost": 15000
